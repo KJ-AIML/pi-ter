@@ -1,6 +1,6 @@
 ---
 name: piter-exp
-description: Run experiments and diagnostics for the pi-ter plugin package inside Pi.
+description: "Use when testing or debugging the pi-ter plugin package inside Pi: trying its slash commands (/piter), custom tools (piter_inspect), extension lifecycle hooks, prompt templates or skill invocations, and checking that pi-ter is linked or loaded in .pi/settings.json."
 ---
 
 # Pi-ter Experimentation Skill
